@@ -1,16 +1,12 @@
-## Hi there 👋
+# Mahfuz Ahmed
+Builder from Bangladesh. I make web apps, AI tools, and code-rendered animation.
 
-<!--
-**m06379899-del/m06379899-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I'm building
+- **Golpo Boli** — a Bangla science animation channel; every video is rendered with code (Python + FFmpeg), no AI video generation. https://m06379899-del.github.io/golpo-boli-website/
+- **E-Dokan** — a shop platform for small businesses in Bangladesh.
+- **Portfolio** — https://yourbbz.netlify.app
+- **Living ASCII portrait** — a web page that turns a face photo into living ASCII art. https://m06379899-del.github.io/sohol-ascii-website/
+- **Browser extensions** — tools that automate repetitive merchant workflows.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I use
+Python, JavaScript, FFmpeg, HTML/CSS, Supabase, GitHub Pages
